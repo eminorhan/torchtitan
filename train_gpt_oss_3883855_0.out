@@ -1,0 +1,459 @@
+I1110 17:33:28.041000 189494 torch/distributed/run.py:686] Using nproc_per_node=8.
+I1110 17:33:28.045000 194374 torch/distributed/run.py:686] Using nproc_per_node=8.
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:117] Using default numa options = None
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212] Starting elastic_operator with launch configs:
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   entrypoint         : ./torchtitan/train.py
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   min_nodes          : 2
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   max_nodes          : 2
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   nproc_per_node     : 8
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   run_id             : 101
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   rdzv_backend       : c10d
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   rdzv_endpoint      : frontier06115:3442
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   rdzv_configs       : {'timeout': 900}
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   max_restarts       : 1
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   monitor_interval   : 0.1
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   log_dir            : /tmp/torchelastic_hu7nswz4
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   metrics_cfg        : {}
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   event_log_handler  : null
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212]   numa_options       : None
+I1110 17:33:39.130000 189494 torch/distributed/launcher/api.py:212] 
+[W1110 17:33:39.091498281 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:3442 (errno: 97 - Address family not supported by protocol).
+I1110 17:33:39.154000 189494 torch/distributed/elastic/agent/server/api.py:871] [default] starting workers for entrypoint: python
+I1110 17:33:39.155000 189494 torch/distributed/elastic/agent/server/api.py:679] [default] Rendezvous'ing worker group
+I1110 17:33:39.158000 194374 torch/distributed/launcher/api.py:117] Using default numa options = None
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212] Starting elastic_operator with launch configs:
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   entrypoint         : ./torchtitan/train.py
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   min_nodes          : 2
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   max_nodes          : 2
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   nproc_per_node     : 8
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   run_id             : 101
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   rdzv_backend       : c10d
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   rdzv_endpoint      : frontier06115:3442
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   rdzv_configs       : {'timeout': 900}
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   max_restarts       : 1
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   monitor_interval   : 0.1
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   log_dir            : /tmp/torchelastic_84pkf154
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   metrics_cfg        : {}
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   event_log_handler  : null
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212]   numa_options       : None
+I1110 17:33:39.159000 194374 torch/distributed/launcher/api.py:212] 
+[W1110 17:33:39.936014127 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:3442 (errno: 97 - Address family not supported by protocol).
+I1110 17:33:39.184000 194374 torch/distributed/elastic/agent/server/api.py:871] [default] starting workers for entrypoint: python
+I1110 17:33:39.184000 194374 torch/distributed/elastic/agent/server/api.py:679] [default] Rendezvous'ing worker group
+[W1110 17:33:39.296056235 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525] [default] Rendezvous complete for workers. Result:
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   restart_count=0
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   master_addr=frontier06115.frontier.olcf.ornl.gov
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   master_port=37171
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   group_rank=1
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   group_world_size=2
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   local_ranks=[0, 1, 2, 3, 4, 5, 6, 7]
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   role_ranks=[8, 9, 10, 11, 12, 13, 14, 15]
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   global_ranks=[8, 9, 10, 11, 12, 13, 14, 15]
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   role_world_sizes=[16, 16, 16, 16, 16, 16, 16, 16]
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   global_world_sizes=[16, 16, 16, 16, 16, 16, 16, 16]
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525]   event_log_handler=null
+I1110 17:33:40.261000 194374 torch/distributed/elastic/agent/server/api.py:525] 
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525] [default] Rendezvous complete for workers. Result:
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   restart_count=0
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   master_addr=frontier06115.frontier.olcf.ornl.gov
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   master_port=37171
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   group_rank=0
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   group_world_size=2
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   local_ranks=[0, 1, 2, 3, 4, 5, 6, 7]
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   role_ranks=[0, 1, 2, 3, 4, 5, 6, 7]
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   global_ranks=[0, 1, 2, 3, 4, 5, 6, 7]
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   role_world_sizes=[16, 16, 16, 16, 16, 16, 16, 16]
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   global_world_sizes=[16, 16, 16, 16, 16, 16, 16, 16]
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525]   event_log_handler=null
+I1110 17:33:40.261000 189494 torch/distributed/elastic/agent/server/api.py:525] 
+I1110 17:33:40.262000 194374 torch/distributed/elastic/agent/server/api.py:687] [default] Starting worker group
+I1110 17:33:40.262000 189494 torch/distributed/elastic/agent/server/api.py:687] [default] Starting worker group
+I1110 17:33:40.262000 194374 torch/distributed/elastic/agent/server/local_elastic_agent.py:296] use_agent_store: True
+I1110 17:33:40.262000 189494 torch/distributed/elastic/agent/server/local_elastic_agent.py:296] use_agent_store: True
+I1110 17:33:40.262000 194374 torch/distributed/elastic/agent/server/local_elastic_agent.py:174] Starting a FileTimerServer with /tmp/watchdog_timer_f669ae02-1fc5-4892-af82-efc8e178b51e ...
+I1110 17:33:40.262000 189494 torch/distributed/elastic/agent/server/local_elastic_agent.py:174] Starting a FileTimerServer with /tmp/watchdog_timer_cfb80392-1e52-4901-80f9-cbc3f18e7892 ...
+I1110 17:33:40.262000 194374 torch/distributed/elastic/timer/file_based_local_timer.py:226] Starting FileTimerServer... max_interval=0.1, daemon=True, file_path=/tmp/watchdog_timer_f669ae02-1fc5-4892-af82-efc8e178b51e
+I1110 17:33:40.263000 189494 torch/distributed/elastic/timer/file_based_local_timer.py:226] Starting FileTimerServer... max_interval=0.1, daemon=True, file_path=/tmp/watchdog_timer_cfb80392-1e52-4901-80f9-cbc3f18e7892
+I1110 17:33:40.263000 194374 torch/distributed/elastic/timer/file_based_local_timer.py:236] Starting watchdog thread...
+I1110 17:33:40.263000 189494 torch/distributed/elastic/timer/file_based_local_timer.py:236] Starting watchdog thread...
+I1110 17:33:40.263000 194374 torch/distributed/elastic/agent/server/local_elastic_agent.py:190] FileTimerServer started
+I1110 17:33:40.263000 189494 torch/distributed/elastic/agent/server/local_elastic_agent.py:190] FileTimerServer started
+I1110 17:33:40.263000 194374 torch/distributed/elastic/agent/server/local_elastic_agent.py:236] Environment variable 'TORCHELASTIC_HEALTH_CHECK_PORT' not found. Do not start health check.
+I1110 17:33:40.263000 189494 torch/distributed/elastic/agent/server/local_elastic_agent.py:236] Environment variable 'TORCHELASTIC_HEALTH_CHECK_PORT' not found. Do not start health check.
+[titan] 2025-11-10 17:33:58,829 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:33:58,837 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[W1110 17:33:58.791808349 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:33:58,859 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:33:58,877 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:33:59,154 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:33:59,159 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[W1110 17:33:59.945534383 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:33:59,204 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:33:59,224 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+[titan] 2025-11-10 17:34:00,312 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,316 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[W1110 17:34:00.088806901 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:34:00,329 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,333 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,579 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,579 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,580 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,581 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,581 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,581 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,581 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,581 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,582 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,583 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,583 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,583 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[W1110 17:34:00.345283849 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.346486203 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.346562240 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.346705838 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.346796664 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:34:00,586 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,586 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,586 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[W1110 17:34:00.347868205 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:34:00,587 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,587 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,588 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,589 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,589 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,589 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,590 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,590 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,590 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+[titan] 2025-11-10 17:34:00,749 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,755 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[W1110 17:34:00.703957871 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:34:00,768 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,771 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,777 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,778 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,778 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,778 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,779 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,779 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,779 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,779 - root - INFO - Starting job: Gpt-oss debug training
+[titan] 2025-11-10 17:34:00,779 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,780 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,780 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[titan] 2025-11-10 17:34:00,780 - root - WARNING - ENV[TORCH_NCCL_ASYNC_ERROR_HANDLING] = 1 will be overridden to 3 based on job config
+[W1110 17:34:00.719762345 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.719883410 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.720180776 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.720671768 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[W1110 17:34:00.721013430 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:34:00,783 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[W1110 17:34:00.722026985 socket.cpp:767] [c10d] The client socket cannot be initialized to connect to [frontier06115.frontier.olcf.ornl.gov]:37171 (errno: 97 - Address family not supported by protocol).
+[titan] 2025-11-10 17:34:00,784 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,784 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,784 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,784 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,785 - root - INFO - Building 1-D device mesh with ['dp_shard'], [16]
+[titan] 2025-11-10 17:34:00,787 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,787 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,787 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,787 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,787 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+[titan] 2025-11-10 17:34:00,788 - root - INFO - [GC] Initial GC collection took 0.00 seconds
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+/lustre/orion/stf218/scratch/emin/torchtitan/torchtitan/distributed/utils.py:139: UserWarning: expandable_segments not supported on this platform (Triggered internally at /pytorch/c10/hip/HIPAllocatorConfig.h:36.)
+  seed_tensor = torch.get_rng_state()[:8].to(device)
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,529 - root - INFO - Loading tokenizer from tokenizer.json
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,547 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,548 - root - INFO - Preparing c4_test dataset from tests/assets/c4_test
+[titan] 2025-11-10 17:34:06,843 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,853 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,894 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,895 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,896 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,939 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,939 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:06,939 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:06,939 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:06,939 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:06,944 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,945 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,952 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:06,952 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:06,953 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:06,953 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:06,978 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:06,978 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:06,978 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:06,979 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:06,980 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:06,980 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:06,980 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:06,980 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:06,980 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:06,980 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:06,980 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:06,980 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:06,988 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,991 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,991 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,992 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:06,996 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:06,996 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:07,009 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,025 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,025 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,025 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,025 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,026 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,026 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,026 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,030 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,030 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,030 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,031 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,045 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:07,051 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,051 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,051 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,051 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,073 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,074 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,074 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,074 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,074 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,075 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,075 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,075 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,076 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,076 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,076 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,076 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,076 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,076 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,076 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,077 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,077 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,078 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,082 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,082 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,082 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,082 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,097 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,109 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:07,122 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,123 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,124 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,124 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,130 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,130 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,130 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,130 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,132 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,154 - root - INFO - Building gpt_oss debugmodel with GptOssModelArgs(_enforced='This field is used to enforce all fields have defaults.', max_batch_size=8, max_seq_len=2048, dtype='bf16', vocab_size=201088, dim=256, moe_inter_dim=2880, n_layers=4, norm_eps=1e-05, moe_args=MoEArgs(num_experts=8, num_shared_experts=0, score_func='softmax', route_norm=False, route_scale=1.0, score_before_experts=False, top_k=4, use_grouped_mm=False, load_balance_coeff=0.001, _debug_force_load_balance=True), swiglu_limit=7.0, head_dim=64, n_heads=64, n_kv_heads=8, sliding_window_size=128, attn_mask_type='causal', use_flex_attn=True, original_seq_len=4096, rope_theta=150000.0, rope_factor=32, beta_fast=32, beta_slow=1)
+[titan] 2025-11-10 17:34:07,179 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,198 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,198 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,198 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,198 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,237 - root - INFO - CUDA capacity: AMD Instinct MI250X with 63.98GiB memory
+[titan] 2025-11-10 17:34:07,237 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,237 - root - INFO - Total parameter count: dense 112,418,304, sparse 70,979,584, active 147,912,192
+[titan] 2025-11-10 17:34:07,238 - root - INFO - [34mModel gpt_oss debugmodel [31msize: 183,397,888 total parameters[39m
+[titan] 2025-11-10 17:34:07,260 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,284 - root - INFO - Applied FSDP to the model
+[titan] 2025-11-10 17:34:07,349 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,350 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,350 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,360 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,360 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,360 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,378 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,378 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,378 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,388 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,388 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,388 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,394 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,394 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,394 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,395 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,395 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,395 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,397 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,397 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,397 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,397 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,397 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,397 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,404 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,404 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,404 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,405 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,405 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,406 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,406 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,407 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,407 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,407 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,407 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,407 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,407 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,407 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,407 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,417 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,417 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,417 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,429 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,429 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,429 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,436 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,436 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,436 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,439 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,439 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,439 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,444 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,444 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,444 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,444 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,444 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,444 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,446 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,446 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,446 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,454 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,454 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,454 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,454 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,454 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,455 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,456 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,456 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,456 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,458 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,458 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,458 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,465 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,466 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,466 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,467 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,467 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,467 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,484 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,484 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,485 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,494 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,494 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,494 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,554 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,554 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,554 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,561 - root - WARNING - Error running lspci, fallback to use device_name
+[titan] 2025-11-10 17:34:07,561 - root - INFO - Peak FLOPS used for computing MFU: 1.915e+14
+[titan] 2025-11-10 17:34:07,561 - root - INFO - CUDA memory usage for model: 0.05GiB(0.08%)
+[titan] 2025-11-10 17:34:07,564 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,564 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,564 - root - INFO - Training starts at step 1
+[titan] 2025-11-10 17:34:07,571 - root - INFO - Mixed precision training is handled by fully_shard
+[titan] 2025-11-10 17:34:07,571 - root - INFO - Trainer is initialized with local batch size 2, global batch size 32, gradient accumulation steps 1, sequence length 2048, total steps 10 (warmup 2)
+[titan] 2025-11-10 17:34:07,571 - root - INFO - Training starts at step 1
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+/lustre/orion/stf218/scratch/emin/myvenv/lib/python3.11/site-packages/torch/nn/attention/flex_attention.py:1622: FutureWarning: return_lse is deprecated and will be removed in v2.10. Please use return_aux=AuxRequest(lse=True) instead.
+  _warn_once(
+slurmstepd: error: *** STEP 3883855.0 ON frontier06115 CANCELLED AT 2025-11-10T17:48:32 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 3883855 ON frontier06115 CANCELLED AT 2025-11-10T17:48:32 DUE TO TIME LIMIT ***
+W1110 17:48:32.610000 194374 torch/distributed/elastic/agent/server/api.py:725] Received 15 death signal, shutting down workers
+I1110 17:48:32.611000 194374 torch/distributed/elastic/timer/file_based_local_timer.py:241] Stopping FileTimerServer
+I1110 17:48:32.612000 194374 torch/distributed/elastic/timer/file_based_local_timer.py:244] Stopping watchdog thread...
+W1110 17:48:32.612000 189494 torch/distributed/elastic/agent/server/api.py:725] Received 15 death signal, shutting down workers
+I1110 17:48:32.613000 189494 torch/distributed/elastic/timer/file_based_local_timer.py:241] Stopping FileTimerServer
+--- Logging error ---
