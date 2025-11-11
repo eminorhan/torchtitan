@@ -254,7 +254,6 @@ class TransformerBlock(nn.Module):
         else:
             layer_mask = attention_masks.get("basic_mask", None)
         assert layer_mask is not None
-
         x = x + self.attention(self.attention_norm(x), rope_cache, layer_mask)
         x = x + self.moe(self.ffn_norm(x))
         return x

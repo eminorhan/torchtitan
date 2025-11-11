@@ -529,7 +529,6 @@ class Trainer(torch.distributed.checkpoint.stateful.Stateful):
                 # need to free pred before bwd to avoid peaking memory
                 del pred
                 loss.backward()
-
         return loss
 
     def train_step(
@@ -547,11 +546,8 @@ class Trainer(torch.distributed.checkpoint.stateful.Stateful):
         # If data runs out during gradient accumulation, that
         # entire step will not be executed.
         for _microbatch in range(self.gradient_accumulation_steps):
-            logger.info(f"We are here 1")
             input_dict, labels = next(data_iterator)
-            logger.info(f"We are here 2")
             loss = self.forward_backward_step(input_dict, labels)
-            logger.info(f"We are here 3")
             accumulated_losses.append(loss.detach())
 
         grad_norm = dist_utils.clip_grad_norm_(

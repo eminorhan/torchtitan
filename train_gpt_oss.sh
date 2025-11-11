@@ -11,12 +11,8 @@
 #SBATCH --array=0
 #SBATCH --qos=debug
 
-# set proxy server to enable communication with outside
-export all_proxy=socks://proxy.ccs.ornl.gov:3128/
-export ftp_proxy=ftp://proxy.ccs.ornl.gov:3128/
-export http_proxy=http://proxy.ccs.ornl.gov:3128/
-export https_proxy=http://proxy.ccs.ornl.gov:3128/
-export no_proxy='localhost,127.0.0.0/8,*.ccs.ornl.gov'
+# activate env
+source /lustre/orion/stf218/scratch/emin/myvenv/bin/activate
 
 # set misc env vars
 export LOGLEVEL=INFO
