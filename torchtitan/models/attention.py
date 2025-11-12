@@ -46,7 +46,7 @@ class FlexAttentionWrapper(torch.nn.Module):
     """
 
     _compiled_flex_attn: ClassVar[Callable] = torch.compile(
-        flex_attention, mode="default"
+        flex_attention, mode="max-autotune-no-cudagraphs"
     )
 
     def forward(
