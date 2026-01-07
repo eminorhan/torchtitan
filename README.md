@@ -37,7 +37,15 @@ pip install -e .
 ```
 
 ### Training
-The SLURM batch script in [`train_gpt_oss.sh`](train_gpt_oss.sh) can be used to train a `gpt-oss-20b` debug model with a context size of 8192 tokens over 2 Frontier nodes (utilizing FSDP + full activation checkpointing). This script uses the training config file in [`torchtitan/experiments/gpt_oss/train_configs/debug_model.toml`](torchtitan/experiments/gpt_oss/train_configs/debug_model.toml). You can modify this config file according to your needs or desires.
+
+**gpt-oss:** The SLURM batch script in [`train_gpt_oss.sh`](train_gpt_oss.sh) can be used to train a `gpt-oss-20b` debug model with a context size of 8192 tokens over 2 Frontier nodes (utilizing FSDP + full activation checkpointing). This script uses the training config file in [`torchtitan/experiments/gpt_oss/train_configs/debug_model.toml`](torchtitan/experiments/gpt_oss/train_configs/debug_model.toml). You can modify this config file according to your needs or desires.
+
+**llama3:** The SLURM batch script in [`train_llama3_70b.sh`](train_llama3_70b.sh) can be used to train a `llama3-70b` debug model with a context size of 8192 tokens over 4 Frontier nodes (utilizing FSDP + full activation checkpointing + 8-way TP). This script uses the training config file in [`torchtitan/models/llama3/train_configs/llama3_70b.toml`](torchtitan/models/llama3/train_configs/llama3_70b.toml). You can modify this config file according to your needs or desires.
+
+Please note that to be able to run the `llama3` models, you first need to download the `llama3` tokenizer as follow (you need to be logged in to your HF account):
+```bash
+python scripts/download_hf_assets.py --repo_id meta-llama/Llama-3.1-8B --assets tokenizer
+```
 
 ### A note on IP network interfaces
 For loading and saving distributed checkpoints, the code uses the `torch.distributed.checkpoint` (DCP) library. A new process group with the `gloo` backend is created for this purpose (separate from the process group used by `nccl` for training). In my experience, the IP network interface to be used by both `gloo` and `nccl` needs to be explicitly set to `hsn0` to make sure communication goes through the high speed network, *i.e.*:
