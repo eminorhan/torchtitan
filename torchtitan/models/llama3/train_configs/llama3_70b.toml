@@ -10,7 +10,7 @@ save_traces_folder = "profile_trace"
 profile_freq = 100
 
 [metrics]
-log_freq = 1
+log_freq = 16
 enable_tensorboard = false
 save_tb_folder = "tb"
 
@@ -54,7 +54,7 @@ async_mode = "disabled" # ["disabled", "async", "async_with_pinned_mem"]
 mode = "full"
 
 [compile]
-enable=false
+enable = true
 components = ["model", "loss"]
 
 [quantize.linear.float8]
